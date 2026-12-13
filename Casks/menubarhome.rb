@@ -10,14 +10,14 @@
 # 「系统设置 → 隐私与安全性」里手动放行。本 cask 刻意不在安装后执行 xattr -cr / spctl 之类命令，
 # 也不使用 --no-quarantine：不替用户关掉隔离属性。公证完成后再考虑提交官方 homebrew/cask。
 cask "menubarhome" do
-  version "1.5.1"
+  version "1.5.3"
 
   on_arm do
-    sha256 "9134dfe8040947d0ea529ee8cdbdbae5bacc8fdcd46687a5f6c92253f2a10bf5"
+    sha256 "22241aa2bdf51976ff8147f84f5d867877e6f363448aeca36775a2b4b1bab6e1"
     url "https://github.com/jryang2026-code/MenuBarHome/releases/download/v#{version}/MenuBarHome-#{version}-arm64.dmg"
   end
   on_intel do
-    sha256 "58698408c5833fee138ba302bfa8a7df230e80aa2d20e265f953a192f263b661"
+    sha256 "29e4a5be52b41f57ef093bf3a351dcbd9b4a3c2e6391127218ca2ecde24afdf2"
     url "https://github.com/jryang2026-code/MenuBarHome/releases/download/v#{version}/MenuBarHome-#{version}-x86_64.dmg"
   end
 
